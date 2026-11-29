@@ -1,5 +1,11 @@
 # The World in One Day — Sunday 29 November 2026
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/chongphoshun/makefun-news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/chongphoshun/makefun-news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
+Entry for [Sum up 29 November's world news in one image](https://make.fun/bounty/news-image-20261129) on [make.fun](https://make.fun/).
+
 A newspaper front page drawn from scratch in Node 22 (standard library
 only). 38 verified stories, 7 regions: 3 leads with drawn scenes, 12 main
 stories, 23 briefs, a BY THE NUMBERS strip, a schematic world map with one
